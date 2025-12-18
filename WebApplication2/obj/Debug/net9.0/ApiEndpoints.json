@@ -118,7 +118,7 @@
   },
   {
     "ContainingType": "WebApplication2.Controllers.PersonsController1",
-    "Method": "CreatePerson",
+    "Method": "create",
     "RelativePath": "api/PersonsController1/CreatePerson",
     "HttpMethod": "POST",
     "IsController": true,
@@ -130,7 +130,43 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApplication2.Controllers.PersonsController1",
+    "Method": "FindbyId",
+    "RelativePath": "api/PersonsController1/FindbyId/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "WebApplication2.Models.Person",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "WebApplication2.Controllers.PersonsController1",

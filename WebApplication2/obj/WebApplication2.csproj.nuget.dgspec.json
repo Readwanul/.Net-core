@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\WebApplication2.csproj": {}
+    "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\WebApplication2.csproj": {}
   },
   "projects": {
-    "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\WebApplication2.csproj": {
+    "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\WebApplication2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\WebApplication2.csproj",
+        "projectUniqueName": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\WebApplication2.csproj",
         "projectName": "WebApplication2",
-        "projectPath": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\WebApplication2.csproj",
+        "projectPath": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\WebApplication2.csproj",
         "packagesPath": "C:\\Users\\Dell\\.nuget\\packages\\",
-        "outputPath": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\obj\\",
+        "outputPath": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

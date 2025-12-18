@@ -1,5 +1,7 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using WebApplication2.Models;
+using WebApplication2.Services;
 
 namespace WebApplication2.Controllers
 {
@@ -23,14 +25,23 @@ namespace WebApplication2.Controllers
 
         [Route("CreatePerson")]
         [HttpPost]
-        public IActionResult CreatePerson([FromBody] Models.Person person)
+        public string create(Person person)
         {
-            if (!ModelState.IsValid)
+            int result = personService.Create(person);
+            if (result == 1)
             {
-                return BadRequest(ModelState);
+                return "Inserted Successfully.";
             }
-            // Logic to add the person to the database would go here
-            return Ok("Person created successfully");
+            else
+            {
+                return result.ToString();
+            }
+        }
+
+        [HttpGet("FindbyId/{Id}")]
+        public Person FindbyId(int Id)
+        {
+            return personService.findbyId(Id);
         }
     }
 }

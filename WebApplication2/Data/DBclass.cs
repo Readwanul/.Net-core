@@ -7,7 +7,6 @@ namespace WebApplication2.Data
         public DBclass(DbContextOptions<DBclass> options) : base(options)
         {
         }
-
         public DbSet<Person> Persons { get; set; }
 
     }

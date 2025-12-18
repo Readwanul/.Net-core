@@ -1,34 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\",
+  "WorkspaceRootPath": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\controllers\\personscontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\controllers\\personscontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:controllers\\personscontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\data\\dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:data\\dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\query\\personquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\query\\personquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:query\\personquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net\\mvc\\webapplication2\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:services\\personservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|d:\\readwan\\11th semester\\.net core\\webapplication2\\data\\dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34670E12-FEB3-4A9E-B14E-1E3677E5855D}|WebApplication2.csproj|solutionrelative:data\\dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,98 +38,93 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "PersonsController1.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Controllers\\PersonsController1.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Controllers\\PersonsController1.cs",
               "RelativeDocumentMoniker": "Controllers\\PersonsController1.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Controllers\\PersonsController1.cs",
-              "RelativeToolTip": "Controllers\\PersonsController1.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCEAAAAJAAAAAAAAAA==",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Controllers\\PersonsController1.cs*",
+              "RelativeToolTip": "Controllers\\PersonsController1.cs*",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-14T14:44:43.981Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "PersonQuery.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Query\\PersonQuery.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Query\\PersonQuery.cs",
               "RelativeDocumentMoniker": "Query\\PersonQuery.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Query\\PersonQuery.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Query\\PersonQuery.cs",
               "RelativeToolTip": "Query\\PersonQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-14T14:35:55.592Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PersonService.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Services\\PersonService.cs",
-              "RelativeDocumentMoniker": "Services\\PersonService.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Services\\PersonService.cs",
-              "RelativeToolTip": "Services\\PersonService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-14T14:24:27.29Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DBclass.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Data\\DBclass.cs",
-              "RelativeDocumentMoniker": "Data\\DBclass.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Data\\DBclass.cs",
-              "RelativeToolTip": "Data\\DBclass.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T14:32:32.764Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Person.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Models\\Person.cs",
-              "RelativeDocumentMoniker": "Models\\Person.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Models\\Person.cs",
-              "RelativeToolTip": "Models\\Person.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAkAAAAoAAAAAAAAAA==",
+              "Title": "PersonService.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Services\\PersonService.cs",
+              "RelativeDocumentMoniker": "Services\\PersonService.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Services\\PersonService.cs",
+              "RelativeToolTip": "Services\\PersonService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T18:51:29.686Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-14T14:24:27.29Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Title": "DBclass.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Data\\DBclass.cs",
+              "RelativeDocumentMoniker": "Data\\DBclass.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Data\\DBclass.cs",
+              "RelativeToolTip": "Data\\DBclass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T18:35:14.376Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-12T14:32:32.764Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Readwan\\11th semester\\.net\\MVC\\WebApplication2\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAAEAAAAAAAAAAAD4vxAAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Models\\Person.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Models\\Person.cs",
+              "RelativeToolTip": "Models\\Person.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T18:12:16.519Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-10T18:51:29.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:35:14.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Readwan\\11th semester\\.NET core\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:12:16.519Z"
             }
           ]
         }
